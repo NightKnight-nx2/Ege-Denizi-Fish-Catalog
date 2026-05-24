@@ -1,0 +1,19 @@
+# Ege Denizi Balıkları — Veri Dosyası
+# Format: BalıkAdı: açıklama metni
+# Yorum satırları # ile başlar
+
+Levrek: Akdeniz ve Ege Denizi kıyılarında yaygın olarak avlanan lezzetli bir balık türüdür
+Çipura: Ege kıyılarında sık rastlanan çipura deniz ürünleri arasında en popüler balıklardan biridir
+Sardalye: Küçük boyutlu ve yağlı eti olan sardalye Ege Denizi sularında bol miktarda bulunur
+Lüfer: Göçmen yapıda olan lüfer mevsime göre Ege ve Karadeniz arasında düzenli olarak dolaşır
+Palamut: Yağlı ve lezzetli etli bir balık olan palamut özellikle sonbahar mevsiminde bol bulunur
+Mercan: Derin deniz sularında yaşayan kırmızı renkli mercan lezzetli eti ile değerli bir balıktır
+Kefal: Hem tuzlu deniz hem tatlı nehir sularına uyum sağlayan kefal kıyı bölgelerinde sık görülür
+Hamsi: Karadeniz kökenli küçük boyutlu hamsi yağlı ve lezzetli etiyle sofraların vazgeçilmezidir
+Barbun: Kızıl ve çizgili dış görünüşüyle dikkat çeken barbun Ege kıyılarında sıkça avlanır
+Dil: Yassı vücutlu ve yumuşak etli olan dil balığı Ege denizinin dip kesimlerinde yaşar
+İzmarit: Küçük ve gümüşi renkli izmarit Ege kıyı şeridinde kayalık alanlarda sürüler halinde bulunur
+Orkinos: Büyük ve hızlı bir balık olan orkinos Akdeniz ve Ege açık sularında göç eder
+Karagöz: Yuvarlak gözlü ve kırmızımsı renkli karagöz kayalık zemini seven bir Ege balığıdır
+Uskumru: Mavi çizgili sırtı olan uskumru göç eden hızlı bir balık türüdür yağlı eti çok lezzetlidir
+Mezgit: Soğuk su seven mezgit kışın Ege kıyılarına yaklaşan beyaz etli bir balıktır

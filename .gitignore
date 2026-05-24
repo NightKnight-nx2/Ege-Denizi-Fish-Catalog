@@ -1,0 +1,46 @@
+# Binary Search Tree & AVL Tree — Ege Denizi Fish Catalog
+# .NET / C# Gitignore
+
+## Build outputs
+bin/
+obj/
+
+## Visual Studio / Rider
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+.idea/
+
+## NuGet
+*.nupkg
+*.snupkg
+packages/
+!**/packages/repositories.config
+*.nuget.props
+*.nuget.targets
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+## Test results
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+*.trx
+
+## OS generated files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+## Export outputs (generated at runtime)
+baliklar_export.json
+baliklar_export.csv
